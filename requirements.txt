@@ -1,0 +1,18 @@
+# Data handling
+pandas
+numpy
+pyarrow        # Parquet files
+pyyaml         # reads config.yaml
+
+# Downloads
+yfinance
+requests       # Treasury, FRED, Cboe, Ken French files
+
+# Modelling
+scikit-learn   # PCA
+statsmodels    # regressions with Newey-West errors
+scipy          # hedge optimisation
+
+# Charts and notebooks
+matplotlib
+jupyterlab

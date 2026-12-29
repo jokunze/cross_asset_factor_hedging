@@ -1,0 +1,52 @@
+# Project settings. Change values here, not in the code.
+
+dates:
+  start: "2010-01-01"
+  end: null                 # null = latest available
+
+# Yahoo Finance tickers
+tickers:
+  equity: [SPY, QQQ, IWM, XLF, XLK, XLE, XLU, EFA, EEM]
+  rates: [SHY, IEF, TLT]
+  credit: [LQD, HYG, JNK]
+  futures: ["ES=F", "NQ=F", "ZN=F", "ZB=F"]
+  volatility: ["^VIX"]
+  # Shorter history than the rest: never let these set the common start date
+  cdx_check: [IGHG, HYHG]
+
+# FRED series
+fred:
+  yields: [DGS2, DGS5, DGS10, DGS30]
+  # Only about 3 years of history: recent cross-check only
+  spreads: [BAMLC0A0CM, BAMLC0A4CBBB, BAMLH0A0HYM2]
+
+# Main CDX proxy: long HYG, short beta x IEF
+cdx_proxy:
+  long: HYG
+  short: IEF
+
+# Sample book to hedge (weights sum to 1)
+portfolio:
+  notional_usd: 10000000
+  weights:
+    equity: 0.40
+    ig_credit: 0.30
+    hy_credit: 0.20
+    long_treasuries: 0.10
+
+model:
+  variance_target: 0.80     # keep PCs until this share is explained
+  window_years: 2           # rolling estimation window
+  rebalance: monthly
+  stress_vix: 25            # VIX above this = stress day
+  var_levels: [0.95, 0.99]
+
+# Assumptions, in basis points of traded value
+costs_bp:
+  futures: 0.5
+  etf: 2.0
+
+stress_periods:
+  covid_2020: ["2020-03-01", "2020-03-31"]
+  rate_shock_2022: ["2022-01-01", "2022-09-30"]
+  regional_banks_2023: ["2023-03-01", "2023-03-31"]

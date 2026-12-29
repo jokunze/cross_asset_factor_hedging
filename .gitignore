@@ -1,0 +1,22 @@
+# Data: rebuilt by the download code, not redistributed
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets (e.g. API keys)
+.env
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Personal planning notes, kept local
+docs/framework.md
