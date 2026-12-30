@@ -35,6 +35,9 @@ portfolio:
     long_treasuries: 0.10
 
 model:
+  # Series used to find the factors. Near-duplicates (futures, JNK, yields, CDX
+  # proxy) are left out so that no risk is counted twice.
+  pca_series: [SPY, QQQ, IWM, XLF, XLK, XLE, XLU, EFA, EEM, SHY, IEF, TLT, LQD, HYG, dVIX]
   variance_target: 0.80     # keep PCs until this share is explained
   window_years: 2           # rolling estimation window
   rebalance: monthly
