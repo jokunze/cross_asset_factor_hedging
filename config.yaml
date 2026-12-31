@@ -50,6 +50,12 @@ model:
   stress_vix: 25            # VIX above this = stress day
   var_levels: [0.95, 0.99]
 
+hedge:
+  naive: [ES=F]             # baseline: equity risk only
+  futures: [ES=F, ZN=F, ZB=F]
+  credit: CDX_PROXY_FIXED   # added in a second version; overlaps the book's HYG
+  ridge: 0.01               # keeps positions small when instruments are alike
+
 # Assumptions, in basis points of traded value
 costs_bp:
   futures: 0.5
