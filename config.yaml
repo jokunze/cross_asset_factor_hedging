@@ -33,6 +33,12 @@ portfolio:
     ig_credit: 0.30
     hy_credit: 0.20
     long_treasuries: 0.10
+  # How each part is split between ETFs (each line sums to 1)
+  holdings:
+    equity: {SPY: 0.50, IWM: 0.25, EFA: 0.25}
+    ig_credit: {LQD: 1.0}
+    hy_credit: {HYG: 1.0}
+    long_treasuries: {TLT: 1.0}
 
 model:
   # Series used to find the factors. Near-duplicates (futures, JNK, yields, CDX
