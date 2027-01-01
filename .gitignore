@@ -18,5 +18,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Personal planning notes, kept local
+# Personal planning and working notes, kept local
 docs/framework.md
+CLAUDE.md
