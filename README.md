@@ -71,6 +71,9 @@ every hedge up to that date stayed the same. The 87.6% result stays between 87.5
 
 ## Reports
 
+**[Full report](reports/report.md)**: method, results and limitations in one document.
+The shorter reports below are written by the scripts:
+
 | Report | Question it answers |
 | --- | --- |
 | [Data quality](reports/data_quality.md) | Can the raw data be trusted, and where not? |
